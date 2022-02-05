@@ -13,5 +13,5 @@ This is what is shown then:
 * Visible entities/total entities
 * Player head position in blocks
 * Player head angle in degrees
-* Block currently looked at
+* Block currently looked at (x y z face: type)
 * Current chunk number, x and z

@@ -5,7 +5,7 @@ Here is the default key mapping:
 | Key | Effect |
 | --- | ------ |
 | Esc | Toggle menu |
-| F3 | Toggle diagnostic numbers |
+| F3 | Toggle [diagnostic information](https://github.com/L3P3/minicraft/wiki/Diagnostics) |
 | P | Pause game |
 | WSAD | Move player horizontally |
 | Space | Move player up |

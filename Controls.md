@@ -11,5 +11,5 @@ Here is the default key mapping:
 | Space | Move player up |
 | Shift | Move player down |
 | Mouse primary | Destroy block |
-| Mouse middle | Pick block type |
+| Mouse middle or G | Pick block type |
 | Mouse secondary | Place block |

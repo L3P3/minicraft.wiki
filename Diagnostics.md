@@ -8,8 +8,9 @@ This is what is shown then:
 * Game time in ticks (blinks when paused)
 * Image resolution width x height
 * Image scaling (multiplier of generated image to fit into usually much bigger screen)
-* Amount of loaded chunks
 * View distance in blocks
+* Amount of loaded/total chunks
+* Memory amount of superchunk
 * Visible entities/total entities
 * Player head position in blocks
 * Player head angle in degrees

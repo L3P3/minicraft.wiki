@@ -20,13 +20,19 @@ And here are a few commands:
 | Command | Explaination |
 | ------- | ------------ |
 | /clear | Delete chat history |
+| /clearinv | Clear inventory |
 | /exit | Close chat |
+| /gamemode <0..2> | Set player's gamemode |
+| /give <id> <count> | Add items to inventory |
 | /help | List some commands |
-| /spawn | Move player to spawn |
+| /me | Report your status |
+| /save | Save world |
+| /spawn | Set spawn point |
+| /teleport [x y z] | Visit spawn or coordinate |
 | /version | Show what are you currently playing |
 | //wand | Select block section by mouse |
 | //exit | Quit selection mouse mode |
-| //pos1 //pos2 | Select block section by current position |
 | //expand vert | Expand current block section to full world height |
-| //show | Show current block section |
+| //pos1 //pos2 | Select block section by current position |
 | //regen | Reset/delete chunk by current position |
+| //show | Show current block section |

@@ -6,6 +6,7 @@ Here is the default key mapping:
 | --- | ------ |
 | Esc | Toggle menu |
 | F3 | Toggle [diagnostic information](https://github.com/L3P3/minicraft/wiki/Diagnostics) |
+| E | Open inventory |
 | P | Pause game |
 | T | Open terminal/chat |
 | WSAD | Move player horizontally |
